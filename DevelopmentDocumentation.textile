@@ -1,12 +1,12 @@
 La solución drainware security endpoint se trata de un sistema modular compuesto por un servicio, un agente de usuario, una extensión shell, y una sandbox. 
 
-!Diagram.png!
+!https://github.com/drainware/dse/blob/master/doc/Diagram.png?raw=true!
 
 
 
 h1. Módulo principal, servicio
 
-!Security_Agent.png!
+!https://github.com/drainware/dse/blob/master/doc/Security_Agent.png?raw=true!
 
 h2. Clase CDrainwareSecurityAgentModule
 
@@ -156,7 +156,7 @@ Es una dll que se genera en base a un archivo de tipo IDL cuyo fin es poder hace
 
 h1. Módulo del Shell
 
-!DrainwareShellExt.png!
+!https://github.com/drainware/dse/blob/master/doc/DrainwareShellExt.png?raw=true!
 
 La función de este módulo es recibir notificaciones del shell del sistema cuando se vaya a copiar o mover un archivo o varios a otro emplazamiento.
 
@@ -183,7 +183,7 @@ Implementa una caja de diálogo que muestra una barra de progreso mientras se es
 
 h1. Módulo de usuario (DwUserAgent.exe)
 
-!DwUserAgent.png!
+!https://github.com/drainware/dse/blob/master/doc/DwUserAgent.png?raw=true!
 
 Esta es una aplicación que se ejecuta por cada usuario que se conecta al equipo. Esta aplicación al iniciarse crea una instancia al objeto IDwService para mantener comunicación con el servicio. Además tiene la función de mostrar los mensajes de bloqueos, alertas o logs del servicio al usuario.
 
@@ -271,7 +271,7 @@ Esta clase es una ventana para mostrar mensajes al usuario que se mostrará en l
 
 h1. Módulo de Impresora
 
-!DrainwarePrintersMonitor.png!
+!https://github.com/drainware/dse/blob/master/doc/DrainwarePrintersMonitor.png?raw=true!
 
 Este módulo implementa una interfaz llamada desde windows para recibir notificaciones cada vez que se envía un trabajo a la impresora.
 
